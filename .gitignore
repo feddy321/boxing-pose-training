@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# Données, sorties et artefacts : jamais versionnés
+data/
+outputs/
+models/
+*.npz
+*.mp4
+*.onnx
+*.pt
+*.pth
+*.tmp

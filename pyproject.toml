@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "boxing-pose"
+version = "0.1.0"
+description = "Prototype RTMPose et classification temporelle des touches de boxe"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26,<3",
+  "scipy>=1.11,<2",
+  "opencv-python>=4.8,<5",
+  "opencv-contrib-python>=4.8,<5",
+  "onnxruntime>=1.17,<2",
+  "rtmlib>=0.0.13,<0.1",
+  "torch>=2.6,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+boxing-pose = "boxing_pose.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["boxing_pose*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
